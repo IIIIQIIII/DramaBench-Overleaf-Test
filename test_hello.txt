@@ -1,0 +1,3 @@
+Hello World - Test for Overleaf Git Integration
+
+This file is used to verify that the git integration between Overleaf and GitHub is working correctly.
